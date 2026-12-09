@@ -11,6 +11,7 @@ Script de Python para OBS Studio que facilita hacer directos IRL (en exteriores)
 - Detecta cuándo el **bitrate es bajo** y cambia a una escena de "LOW BITRATE".
 - Vuelve a la escena normal cuando la conexión se mantiene estable.
 - No te pisa: si estás en otra escena a propósito, no te la cambia.
+<img width="1164" height="984" alt="{120C2A0E-A999-41B4-8F10-E9FA13B70D73}" src="https://github.com/user-attachments/assets/2e6af5e4-e202-415c-b256-9138c2911b68" />
 
 ## Cómo funciona
 
