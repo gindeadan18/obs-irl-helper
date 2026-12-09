@@ -77,13 +77,6 @@ New-NetFirewallRule -DisplayName "OBS SRT 9000" -Direction Inbound -Protocol UDP
 - Probado solo en Windows 11 con OBS 33.0.3.
 - RTMP en modo listener depende del soporte de FFmpeg en OBS y es menos fiable que SRT.
 
-## Mejoras posibles
-
-- Plugin nativo en C++ que lea estadísticas reales del flujo SRT.
-- Soporte de SRTLA mediante un receptor externo.
-- Aplicación de escritorio con panel de estado y control por obs-websocket.
-- Separar la lógica de estados de la API de OBS para poder probarla con tests unitarios.
-
 ## Desarrollo
 
 El código se escribió con la asistencia de [Claude](https://claude.ai) (Anthropic): yo definí los requisitos, probé cada versión en mi OBS e iteré con los fallos reales que fueron apareciendo.
